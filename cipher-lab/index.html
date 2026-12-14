@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cipher-lab</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>cipher-lab</h1>
+    <input type="text" id="textInput" placeholder="Type a message" />
+
+    <h2>Base64 (encoding)</h2>
+    <button id="encodeBtn">Encode</button>
+    <button id="decodeBtn">Decode</button>
+    <p id="base64Out"></p>
+
+    <h2>Caeser cipher</h2>
+    <label
+      >Shift: <input type="number" id="shift" value="3" min="1" max="25"
+    /></label>
+    <button id="encryptBtn">Encrypt</button>
+    <button id="crackBtn">Try all shifts</button>
+    <pre id="caesarOut"></pre>
+  </body>
+</html>
