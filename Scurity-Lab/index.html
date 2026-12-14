@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>security-lab</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>commentBox</h1>
+    <input type="txt" id="commentInput" placeholder="write a comment" />
+    <button id="postBtn">post</button>
+
+    <h2>Unsafe version (innerHTML)</h2>
+    <div id="unsafeBox"></div>
+
+    <h2>Safe version (textContent)</h2>
+    <div id="safeBox"></div>
+  </body>
+</html>
